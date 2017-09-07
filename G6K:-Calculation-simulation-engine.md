@@ -9,7 +9,7 @@ A calculation simulator is an online service made available to a user to enable 
 
 # How does it work  ?
 
-![](en/g6k-schema.png) 
+![](http://eureka2.github.io/g6k/documentation/en/g6k-schema.png) 
 
 An administrator or a contributor defines the data to be requested to the user via forms and the results to be returned (possibly via intermediate calculation data).
 
